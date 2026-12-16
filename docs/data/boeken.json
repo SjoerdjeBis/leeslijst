@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15T22:59:15+00:00",
+ "bijgewerkt": "2026-12-16T14:17:31+00:00",
  "export": "2026-11-17",
  "boeken": [
   {
@@ -11,7 +11,7 @@
    "jaar": 2026,
    "toegevoegd": "2026-11-17",
    "edities": [],
-   "gecontroleerd": "2026-12-15T22:57:41+00:00",
+   "gecontroleerd": "2026-12-16T14:15:45+00:00",
    "historie": [
     {
      "datum": "2026-11-17",
@@ -29,14 +29,19 @@
    "jaar": 2026,
    "toegevoegd": "2026-11-04",
    "edities": [],
-   "gecontroleerd": "2026-12-15T22:57:35+00:00",
+   "gecontroleerd": "2026-12-16T14:15:31+00:00",
    "historie": [
     {
      "datum": "2026-11-17",
      "status": "niet"
+    },
+    {
+     "datum": "2026-12-16",
+     "status": "elders_uitgeleend"
     }
    ],
-   "status": "niet"
+   "status": "elders_uitgeleend",
+   "nieuw_sinds": "2026-12-16"
   },
   {
    "id": "260705701",
@@ -47,7 +52,7 @@
    "jaar": 2026,
    "toegevoegd": "2026-11-04",
    "edities": [],
-   "gecontroleerd": "2026-12-15T22:57:39+00:00",
+   "gecontroleerd": "2026-12-16T14:15:43+00:00",
    "historie": [
     {
      "datum": "2026-11-17",
@@ -84,7 +89,7 @@
      ]
     }
    ],
-   "gecontroleerd": "2026-12-15T22:57:27+00:00",
+   "gecontroleerd": "2026-12-16T14:15:30+00:00",
    "historie": [
     {
      "datum": "2026-10-19",
@@ -134,7 +139,7 @@
      ]
     }
    ],
-   "gecontroleerd": "2026-12-15T22:57:27+00:00",
+   "gecontroleerd": "2026-12-16T14:15:31+00:00",
    "historie": [
     {
      "datum": "2026-10-07",
@@ -182,7 +187,7 @@
      ]
     }
    ],
-   "gecontroleerd": "2026-12-15T22:57:27+00:00",
+   "gecontroleerd": "2026-12-16T14:15:31+00:00",
    "historie": [
     {
      "datum": "2026-10-07",
@@ -220,7 +225,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:35+00:00"
+   "gecontroleerd": "2026-12-16T14:15:40+00:00"
   },
   {
    "id": "18194507",
@@ -262,7 +267,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:29+00:00"
+   "gecontroleerd": "2026-12-16T14:15:33+00:00"
   },
   {
    "id": "244991366",
@@ -300,7 +305,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:30+00:00"
+   "gecontroleerd": "2026-12-16T14:15:32+00:00"
   },
   {
    "id": "213870083",
@@ -346,7 +351,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:31+00:00"
+   "gecontroleerd": "2026-12-16T14:15:34+00:00"
   },
   {
    "id": "247970449",
@@ -365,7 +370,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:40+00:00"
+   "gecontroleerd": "2026-12-16T14:15:43+00:00"
   },
   {
    "id": "54870256",
@@ -384,7 +389,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:41+00:00"
+   "gecontroleerd": "2026-12-16T14:15:41+00:00"
   },
   {
    "id": "252544111",
@@ -403,7 +408,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:41+00:00"
+   "gecontroleerd": "2026-12-16T14:15:46+00:00"
   },
   {
    "id": "246655250",
@@ -422,7 +427,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:48+00:00"
+   "gecontroleerd": "2026-12-16T14:15:50+00:00"
   },
   {
    "id": "251286424",
@@ -472,7 +477,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:42+00:00"
+   "gecontroleerd": "2026-12-16T14:15:45+00:00"
   },
   {
    "id": "251437359",
@@ -530,7 +535,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:42+00:00"
+   "gecontroleerd": "2026-12-16T14:15:44+00:00"
   },
   {
    "id": "248237688",
@@ -592,7 +597,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:43+00:00"
+   "gecontroleerd": "2026-12-16T14:15:46+00:00"
   },
   {
    "id": "231183649",
@@ -611,7 +616,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:02+00:00"
+   "gecontroleerd": "2026-12-16T14:16:05+00:00"
   },
   {
    "id": "9744267",
@@ -657,7 +662,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:43+00:00"
+   "gecontroleerd": "2026-12-16T14:15:47+00:00"
   },
   {
    "id": "236762685",
@@ -723,7 +728,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:43+00:00"
+   "gecontroleerd": "2026-12-16T14:15:47+00:00"
   },
   {
    "id": "12338137",
@@ -779,7 +784,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:45+00:00"
+   "gecontroleerd": "2026-12-16T14:15:48+00:00"
   },
   {
    "id": "236863665",
@@ -798,7 +803,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:58+00:00"
+   "gecontroleerd": "2026-12-16T14:16:02+00:00"
   },
   {
    "id": "61675059",
@@ -840,7 +845,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:45+00:00"
+   "gecontroleerd": "2026-12-16T14:15:49+00:00"
   },
   {
    "id": "238214677",
@@ -859,7 +864,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:06+00:00"
+   "gecontroleerd": "2026-12-16T14:16:10+00:00"
   },
   {
    "id": "229071922",
@@ -878,7 +883,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:56+00:00"
+   "gecontroleerd": "2026-12-16T14:16:00+00:00"
   },
   {
    "id": "59947696",
@@ -916,7 +921,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:49+00:00"
+   "gecontroleerd": "2026-12-16T14:15:52+00:00"
   },
   {
    "id": "231862231",
@@ -962,7 +967,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:51+00:00"
+   "gecontroleerd": "2026-12-16T14:15:54+00:00"
   },
   {
    "id": "222077951",
@@ -985,7 +990,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:02+00:00"
+   "gecontroleerd": "2026-12-16T14:16:06+00:00"
   },
   {
    "id": "214906792",
@@ -1007,9 +1012,9 @@
       {
        "vestiging": "Zevenaar",
        "westervoort": false,
-       "status": "Uitgeleend tot",
+       "status": "Uitgeleend",
        "aanwezig": false,
-       "terug": "2027-01-19",
+       "terug": null,
        "plek": "Romans Historisch HULS"
       }
      ]
@@ -1031,7 +1036,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:57:57+00:00"
+   "gecontroleerd": "2026-12-16T14:16:02+00:00"
   },
   {
    "id": "15710299",
@@ -1050,7 +1055,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:04+00:00"
+   "gecontroleerd": "2026-12-16T14:16:10+00:00"
   },
   {
    "id": "70897",
@@ -1100,7 +1105,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:00+00:00"
+   "gecontroleerd": "2026-12-16T14:16:04+00:00"
   },
   {
    "id": "215511692",
@@ -1138,7 +1143,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:01+00:00"
+   "gecontroleerd": "2026-12-16T14:16:06+00:00"
   },
   {
    "id": "26101",
@@ -1176,7 +1181,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:09+00:00"
+   "gecontroleerd": "2026-12-16T14:16:14+00:00"
   },
   {
    "id": "28634",
@@ -1232,7 +1237,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:07+00:00"
+   "gecontroleerd": "2026-12-16T14:16:12+00:00"
   },
   {
    "id": "123136728",
@@ -1282,7 +1287,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:04+00:00"
+   "gecontroleerd": "2026-12-16T14:16:09+00:00"
   },
   {
    "id": "59412935",
@@ -1320,7 +1325,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:05+00:00"
+   "gecontroleerd": "2026-12-16T14:16:09+00:00"
   },
   {
    "id": "231797240",
@@ -1339,7 +1344,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:12+00:00"
+   "gecontroleerd": "2026-12-16T14:16:19+00:00"
   },
   {
    "id": "3679",
@@ -1358,7 +1363,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:12+00:00"
+   "gecontroleerd": "2026-12-16T14:16:18+00:00"
   },
   {
    "id": "3170060",
@@ -1377,7 +1382,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:13+00:00"
+   "gecontroleerd": "2026-12-16T14:16:19+00:00"
   },
   {
    "id": "229039552",
@@ -1419,7 +1424,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:09+00:00"
+   "gecontroleerd": "2026-12-16T14:16:14+00:00"
   },
   {
    "id": "227857492",
@@ -1438,7 +1443,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:22+00:00"
+   "gecontroleerd": "2026-12-16T14:16:27+00:00"
   },
   {
    "id": "5107",
@@ -1457,7 +1462,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:15+00:00"
+   "gecontroleerd": "2026-12-16T14:16:22+00:00"
   },
   {
    "id": "44468805",
@@ -1519,7 +1524,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:14+00:00"
+   "gecontroleerd": "2026-12-16T14:16:20+00:00"
   },
   {
    "id": "209761993",
@@ -1538,7 +1543,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:29+00:00"
+   "gecontroleerd": "2026-12-16T14:16:37+00:00"
   },
   {
    "id": "209017293",
@@ -1588,7 +1593,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:14+00:00"
+   "gecontroleerd": "2026-12-16T14:16:20+00:00"
   },
   {
    "id": "219299241",
@@ -1626,7 +1631,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:16+00:00"
+   "gecontroleerd": "2026-12-16T14:16:22+00:00"
   },
   {
    "id": "63891719",
@@ -1664,7 +1669,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:16+00:00"
+   "gecontroleerd": "2026-12-16T14:16:22+00:00"
   },
   {
    "id": "28396549",
@@ -1683,7 +1688,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:32+00:00"
+   "gecontroleerd": "2026-12-16T14:16:40+00:00"
   },
   {
    "id": "206828258",
@@ -1702,7 +1707,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:32+00:00"
+   "gecontroleerd": "2026-12-16T14:16:39+00:00"
   },
   {
    "id": "215800969",
@@ -1721,7 +1726,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:24+00:00"
+   "gecontroleerd": "2026-12-16T14:16:31+00:00"
   },
   {
    "id": "199333629",
@@ -1740,7 +1745,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:28+00:00"
+   "gecontroleerd": "2026-12-16T14:16:35+00:00"
   },
   {
    "id": "9658390",
@@ -1796,7 +1801,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:27+00:00"
+   "gecontroleerd": "2026-12-16T14:16:35+00:00"
   },
   {
    "id": "770754",
@@ -1850,7 +1855,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:28+00:00"
+   "gecontroleerd": "2026-12-16T14:16:36+00:00"
   },
   {
    "id": "211052285",
@@ -1892,7 +1897,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:29+00:00"
+   "gecontroleerd": "2026-12-16T14:16:38+00:00"
   },
   {
    "id": "49249766",
@@ -1930,7 +1935,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:29+00:00"
+   "gecontroleerd": "2026-12-16T14:16:37+00:00"
   },
   {
    "id": "59808603",
@@ -1949,7 +1954,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:38+00:00"
+   "gecontroleerd": "2026-12-16T14:16:46+00:00"
   },
   {
    "id": "33253215",
@@ -2007,7 +2012,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:30+00:00"
+   "gecontroleerd": "2026-12-16T14:16:38+00:00"
   },
   {
    "id": "18378023",
@@ -2045,7 +2050,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:34+00:00"
+   "gecontroleerd": "2026-12-16T14:16:43+00:00"
   },
   {
    "id": "13002528",
@@ -2091,7 +2096,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:30+00:00"
+   "gecontroleerd": "2026-12-16T14:16:39+00:00"
   },
   {
    "id": "63269510",
@@ -2129,7 +2134,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:31+00:00"
+   "gecontroleerd": "2026-12-16T14:16:39+00:00"
   },
   {
    "id": "32620332",
@@ -2151,15 +2156,15 @@
       {
        "vestiging": "Duiven",
        "westervoort": false,
-       "status": "Aanwezig",
-       "aanwezig": true,
+       "status": "Uitgeleend",
+       "aanwezig": false,
        "terug": null,
        "plek": "Romans Literatuur REID"
       }
      ]
     }
    ],
-   "status": "elders",
+   "status": "elders_uitgeleend",
    "historie": [
     {
      "datum": "2026-10-07",
@@ -2168,10 +2173,14 @@
     {
      "datum": "2026-11-05",
      "status": "elders"
+    },
+    {
+     "datum": "2026-12-16",
+     "status": "elders_uitgeleend"
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:33+00:00"
+   "gecontroleerd": "2026-12-16T14:16:40+00:00"
   },
   {
    "id": "36587351",
@@ -2225,7 +2234,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:34+00:00"
+   "gecontroleerd": "2026-12-16T14:16:41+00:00"
   },
   {
    "id": "175194515",
@@ -2279,7 +2288,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:34+00:00"
+   "gecontroleerd": "2026-12-16T14:16:42+00:00"
   },
   {
    "id": "96177629",
@@ -2321,7 +2330,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:34+00:00"
+   "gecontroleerd": "2026-12-16T14:16:42+00:00"
   },
   {
    "id": "52191015",
@@ -2375,7 +2384,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:34+00:00"
+   "gecontroleerd": "2026-12-16T14:16:42+00:00"
   },
   {
    "id": "63192053",
@@ -2413,7 +2422,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:35+00:00"
+   "gecontroleerd": "2026-12-16T14:16:43+00:00"
   },
   {
    "id": "61314161",
@@ -2455,7 +2464,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:35+00:00"
+   "gecontroleerd": "2026-12-16T14:16:43+00:00"
   },
   {
    "id": "39723057",
@@ -2477,9 +2486,9 @@
       {
        "vestiging": "Zevenaar",
        "westervoort": false,
-       "status": "Aanwezig",
-       "aanwezig": true,
-       "terug": null,
+       "status": "Uitgeleend tot",
+       "aanwezig": false,
+       "terug": "2027-01-13",
        "plek": "Romans Literatuur MIDD"
       },
       {
@@ -2501,7 +2510,7 @@
      ]
     }
    ],
-   "status": "elders",
+   "status": "elders_uitgeleend",
    "historie": [
     {
      "datum": "2026-10-07",
@@ -2526,10 +2535,14 @@
     {
      "datum": "2026-12-15",
      "status": "elders"
+    },
+    {
+     "datum": "2026-12-16",
+     "status": "elders_uitgeleend"
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:35+00:00"
+   "gecontroleerd": "2026-12-16T14:16:43+00:00"
   },
   {
    "id": "3316995",
@@ -2567,7 +2580,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:35+00:00"
+   "gecontroleerd": "2026-12-16T14:16:44+00:00"
   },
   {
    "id": "7848758",
@@ -2605,7 +2618,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:35+00:00"
+   "gecontroleerd": "2026-12-16T14:16:44+00:00"
   },
   {
    "id": "123996873",
@@ -2659,7 +2672,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:36+00:00"
+   "gecontroleerd": "2026-12-16T14:16:45+00:00"
   },
   {
    "id": "122988667",
@@ -2697,7 +2710,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:36+00:00"
+   "gecontroleerd": "2026-12-16T14:16:45+00:00"
   },
   {
    "id": "61157639",
@@ -2716,7 +2729,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:51+00:00"
+   "gecontroleerd": "2026-12-16T14:17:00+00:00"
   },
   {
    "id": "63105991",
@@ -2735,7 +2748,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:44+00:00"
+   "gecontroleerd": "2026-12-16T14:16:53+00:00"
   },
   {
    "id": "61174603",
@@ -2773,7 +2786,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:37+00:00"
+   "gecontroleerd": "2026-12-16T14:16:45+00:00"
   },
   {
    "id": "63096631",
@@ -2792,7 +2805,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:43+00:00"
+   "gecontroleerd": "2026-12-16T14:16:52+00:00"
   },
   {
    "id": "62207301",
@@ -2830,7 +2843,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:38+00:00"
+   "gecontroleerd": "2026-12-16T14:16:46+00:00"
   },
   {
    "id": "223380",
@@ -2849,7 +2862,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:58+00:00"
+   "gecontroleerd": "2026-12-16T14:17:08+00:00"
   },
   {
    "id": "12164300",
@@ -2868,7 +2881,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:44+00:00"
+   "gecontroleerd": "2026-12-16T14:16:54+00:00"
   },
   {
    "id": "466518",
@@ -2958,7 +2971,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:45+00:00"
+   "gecontroleerd": "2026-12-16T14:16:54+00:00"
   },
   {
    "id": "50998056",
@@ -2977,7 +2990,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:59:01+00:00"
+   "gecontroleerd": "2026-12-16T14:17:12+00:00"
   },
   {
    "id": "50625669",
@@ -3015,8 +3028,8 @@
       {
        "vestiging": "Giesbeek",
        "westervoort": false,
-       "status": "Uitgeleend",
-       "aanwezig": false,
+       "status": "Aanwezig",
+       "aanwezig": true,
        "terug": null,
        "plek": "[VRO] OWEN"
       }
@@ -3065,7 +3078,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:46+00:00"
+   "gecontroleerd": "2026-12-16T14:16:56+00:00"
   },
   {
    "id": "9530",
@@ -3084,7 +3097,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:55+00:00"
+   "gecontroleerd": "2026-12-16T14:17:05+00:00"
   },
   {
    "id": "50911074",
@@ -3150,7 +3163,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:46+00:00"
+   "gecontroleerd": "2026-12-16T14:16:56+00:00"
   },
   {
    "id": "59484492",
@@ -3169,7 +3182,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:53+00:00"
+   "gecontroleerd": "2026-12-16T14:17:03+00:00"
   },
   {
    "id": "57328903",
@@ -3207,7 +3220,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:52+00:00"
+   "gecontroleerd": "2026-12-16T14:17:02+00:00"
   },
   {
    "id": "27422401",
@@ -3253,7 +3266,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:53+00:00"
+   "gecontroleerd": "2026-12-16T14:17:03+00:00"
   },
   {
    "id": "54985743",
@@ -3295,7 +3308,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:54+00:00"
+   "gecontroleerd": "2026-12-16T14:17:05+00:00"
   },
   {
    "id": "56597885",
@@ -3341,7 +3354,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:55+00:00"
+   "gecontroleerd": "2026-12-16T14:17:05+00:00"
   },
   {
    "id": "58274159",
@@ -3401,7 +3414,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:56+00:00"
+   "gecontroleerd": "2026-12-16T14:17:06+00:00"
   },
   {
    "id": "36217837",
@@ -3447,7 +3460,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:56+00:00"
+   "gecontroleerd": "2026-12-16T14:17:07+00:00"
   },
   {
    "id": "59120150",
@@ -3485,7 +3498,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:56+00:00"
+   "gecontroleerd": "2026-12-16T14:17:06+00:00"
   },
   {
    "id": "29630960",
@@ -3569,7 +3582,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:57+00:00"
+   "gecontroleerd": "2026-12-16T14:17:08+00:00"
   },
   {
    "id": "55042186",
@@ -3607,7 +3620,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:58+00:00"
+   "gecontroleerd": "2026-12-16T14:17:09+00:00"
   },
   {
    "id": "54441362",
@@ -3657,7 +3670,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:58+00:00"
+   "gecontroleerd": "2026-12-16T14:17:09+00:00"
   },
   {
    "id": "55202144",
@@ -3699,7 +3712,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:58+00:00"
+   "gecontroleerd": "2026-12-16T14:17:09+00:00"
   },
   {
    "id": "41136614",
@@ -3718,7 +3731,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:59:15+00:00"
+   "gecontroleerd": "2026-12-16T14:17:29+00:00"
   },
   {
    "id": "13413970",
@@ -3764,7 +3777,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:59+00:00"
+   "gecontroleerd": "2026-12-16T14:17:10+00:00"
   },
   {
    "id": "23690388",
@@ -3806,7 +3819,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:58:59+00:00"
+   "gecontroleerd": "2026-12-16T14:17:10+00:00"
   },
   {
    "id": "21413662",
@@ -3825,7 +3838,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:59:13+00:00"
+   "gecontroleerd": "2026-12-16T14:17:31+00:00"
   },
   {
    "id": "33380938",
@@ -3867,7 +3880,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:59:00+00:00"
+   "gecontroleerd": "2026-12-16T14:17:13+00:00"
   },
   {
    "id": "49127718",
@@ -3886,7 +3899,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:59:09+00:00"
+   "gecontroleerd": "2026-12-16T14:17:27+00:00"
   },
   {
    "id": "56028895",
@@ -3924,7 +3937,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:59:01+00:00"
+   "gecontroleerd": "2026-12-16T14:17:13+00:00"
   },
   {
    "id": "43625681",
@@ -4010,7 +4023,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:59:01+00:00"
+   "gecontroleerd": "2026-12-16T14:17:14+00:00"
   },
   {
    "id": "30194212",
@@ -4056,7 +4069,7 @@
     }
    ],
    "nieuw_sinds": null,
-   "gecontroleerd": "2026-12-15T22:59:03+00:00"
+   "gecontroleerd": "2026-12-16T14:17:15+00:00"
   }
  ]
 }
